@@ -1,0 +1,25 @@
+#box1 {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(115, 218, 255);
+    position: sticky; 
+    top: 0px;
+
+    /* top: 50px; /*-50px would make it go up*/
+    /* left: 50px; /*-50px would make it go left inside*/
+}
+
+/*relative = normal position (p goes right below the box)*/
+/*fixed = goes even if you scroll (p stays in the same place)*/
+/*absolute = stays with the other box when it moves*/
+/*sticky = toggles between relative and fixed, depending on the scroll position*/
+/*static = default value.*/
+
+#box2 {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 115, 115);
+    position: sticky; 
+    top: 50px;
+    left: 50px;
+}
